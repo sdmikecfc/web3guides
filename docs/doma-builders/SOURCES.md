@@ -1,6 +1,6 @@
 # Research notes: Building on Doma
 
-[Back to the builder guide](README.md)
+[Back to the builder guide](README.md) · [Step-by-step build path](BUILD_PATH.md)
 
 **Reviewed: 2 December 2026.** This appendix records the evidence behind the guide, including its limits. It is a reference for updating the resource, not a claim that every integration has been tested in production.
 
@@ -86,6 +86,8 @@ Domain rentals, prediction markets, lending and redeemable collectibles remain p
 The guide retains the supplied tools: [Claude Code](https://claude.com/product/claude-code), [Codex](https://chatgpt.com/codex), [Cursor](https://cursor.com), [GitHub](https://github.com), [Cloudflare](https://cloudflare.com), [Vercel](https://vercel.com) and [Supabase](https://supabase.com). They are alternatives for coding, source control, hosting and storage. No current pricing, free-tier allowance, performance or universal compatibility is promised. A project does not need accounts with every provider.
 
 ## Lessons verified in our repository
+
+The companion [build path](BUILD_PATH.md) is a proposed learning and delivery sequence derived from these lessons. Its Next.js starter commands and flags were checked against the official [installation guide](https://nextjs.org/docs/app/getting-started/installation) and [create-next-app reference](https://nextjs.org/docs/app/api-reference/cli/create-next-app). No starter was installed or application built as part of writing this workbook. Suggested filenames are application design choices, not Doma APIs. Auction contracts, test deployments and payment flows remain work for the reader to implement and verify.
 
 These locally inspected files support implementation lessons, not a current production audit. Some are unpublished, so paths are review references rather than public download links. The three guide files can be shared without publishing application code. Participant identities, wallet mappings and private operating details are omitted.
 

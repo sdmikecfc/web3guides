@@ -18,11 +18,19 @@ Domain tokens can do more than sit in a wallet. Imagine:
 
 **How could you earn?** Sales fees, game purchases, hosted tournaments, rental commissions, hosting and campaign fees. Each idea needs a product people want to use.
 
-We've researched **10 ideas**, how tokens fit, what Doma already supports and what needs building. There are copy-paste AI prompts, official resources and lessons from our own projects.
+**How do you actually start?** Follow the worked auction-house build:
 
-These are build ideas, not ready-made integrations. Start with one complete experience and test it before using real funds.
+1. Write the rules and run your first local app.
+2. Read one real domain from Doma.
+3. Build a simulated auction with two bidders.
+4. Test settlement, refunds and recovery.
+5. Run a small reviewed pilot, then grow from real use.
+
+Each stage has actions, AI prompts and a check before moving on. There are also paths for prediction markets and games. Learn the next skill by building the next part.
 
 👉 **[Explore the Doma Builder Guide](https://github.com/sdmikecfc/web3guides/blob/main/docs/doma-builders/README.md)**
+
+🔨 **[Start the step-by-step build](https://github.com/sdmikecfc/web3guides/blob/main/docs/doma-builders/BUILD_PATH.md)**
 
 Which would you use? Which would you build? Pick one, share a demo and tell us what help you need. 🦦
 <!-- discord-message-end -->

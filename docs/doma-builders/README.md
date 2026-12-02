@@ -4,6 +4,8 @@
 
 Research reviewed December 2, 2026. [Sources and verification notes](SOURCES.md) · [Discord post](DISCORD_POST.md)
 
+**Want to build, not just browse ideas? [Start the step-by-step build path](BUILD_PATH.md).** It takes you from a new local app to one real Doma data read, a complete simulated auction, tested settlement, a small pilot and a growing marketplace. Each stage explains what to learn, what to do and how to check your work.
+
 Doma gives builders two interesting ingredients: internet domains represented on-chain, and fractional domain tokens people can bring into applications. Build places where people use those assets: bid on a domain, buy one together, back a project, play a game or launch a site.
 
 AI can help build those products. Start with one auction, one market or one game. A small first release can still be part of an ambitious idea.
@@ -213,25 +215,18 @@ We compared Ethereum/Base Uniswap, BNB Chain PancakeSwap, Solana Raydium and Bas
 
 ## Build the product in small releases
 
-1. **Choose one complete experience.** An auction someone can finish is a first product. A landing page is preparation for it.
-2. **Find the first users.** Auctions need sellers and bidders; predictions need participation and credible results; games need people who enjoy playing. Validate both sides of a marketplace.
-3. **Draw the asset flow.** What enters, who controls it, what users receive, your fee and the exit/refund path.
-4. **Prototype with simulated funds.** Build success, cancellation, timeout and recovery. AI can help with screens, APIs and tests.
-5. **Prove integrations one at a time.** Read official docs, inspect SDKs, verify contracts and compare real responses. Do not invent missing APIs, token rights or oracle deployments.
-6. **Review the parts that control value.** Custom escrow, lending, prediction and redemption contracts need experienced security review. Real-money prediction, lending and random-pack launches also need jurisdiction-specific legal review.
-7. **Launch narrowly.** One asset and a small group are enough to test a meaningful product. Expand once payment, withdrawal and recovery work.
+Use the [worked auction-house build path](BUILD_PATH.md). It contains setup commands, a brief template, file responsibilities, AI prompts and acceptance checks.
 
-Use this shared prompt before the idea-specific one:
+| Your next milestone | What you should be able to demonstrate |
+|---|---|
+| Write the brief and run a starter | Explain the rules, edit the page and restart it |
+| Read one domain | Show the real source behind its identity, ownership and expiry |
+| Simulate one auction | Two bidders, persistent history, closing and failure cases |
+| Prove settlement | Test NFT transfer, proceeds, fees and refunds against actual evidence |
+| Run a reviewed pilot | Other users complete the flow and recovery works |
+| Grow the platform | Add features because usage and customer feedback justify them |
 
-> Help me build [product] on Doma for [users]. Read official references. Separate existing features, custom code and unknowns. Map the user journey, asset flow, fee and failure paths. Keep secrets out of client code and Git. Do not deploy contracts, move funds or change DNS without my instruction. Give me a testable first milestone, not just a landing page.
-
-The official AI skill can provide Doma references in compatible tools:
-
-```sh
-npx skills add d3-inc/doma-skill
-```
-
-Read its prerequisites and permissions. The CLI can move funds and change DNS; installing a skill does not authorize those actions. Public reads do not need your main wallet's private key. Never put a seed phrase or signing key in chat.
+The same workbook includes shorter paths for prediction markets, games and redeemable collectibles. Start with the next checkable milestone and keep the larger product as your destination.
 
 ## How we learned to build on Doma
 
